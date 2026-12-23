@@ -1,0 +1,18 @@
+{
+  "name": "codex-workflow",
+  "displayName": "Codex Workflow",
+  "version": "1.1.0",
+  "author": {
+    "name": "MeLoDytonghua",
+    "url": "https://github.com/MeLoDytonghua"
+  },
+  "homepage": "https://github.com/MeLoDytonghua/agy-codex-workflow",
+  "repository": "https://github.com/MeLoDytonghua/agy-codex-workflow.git",
+  "description": "Antigravity orchestrates Codex across L1/L2/L3 tiers with anti-sycophancy guardrails, adversarial plan review and independent P0/P1 code review. Codex escalates blocked tasks to Antigravity, which handles evidence-based acceptance.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "按 L1 修正设置页的提示文案，先确认文件和验证方式。",
+    "按 L2 复现这个 Bug，确认方案后让 Codex 修复并独立审查。",
+    "按 L3 规划并发重构，先让 Codex 只读审查方案，再把取舍交给我。"
+  ]
+}
