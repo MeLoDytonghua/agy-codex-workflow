@@ -1,8 +1,8 @@
-# agy-codex-workflow
+# AGY Codex Workflow
 
-**Codex Workflow** 是 Antigravity（AGY）与 OpenAI Codex 的双核协作工作流插件。AGY 读代码、访谈和设计方案，你决定关键取舍。方案确认后，Codex 负责实现，独立的 Codex 会话负责只读审查，AGY 亲自验证并汇报结果。
+**AGY Codex Workflow** 是 Antigravity（AGY）与 OpenAI Codex 的双核协作工作流插件。AGY 读代码、访谈和设计方案，你决定关键取舍。方案确认后，Codex 负责实现，独立的 Codex 会话负责只读审查，AGY 亲自验证并汇报结果。
 
-插件通过[全局规则](rules/AGENTS.md)和[编排技能](skills/codex-orchestrator/SKILL.md)约定工作方式。`README.md` 仅供人阅读，不会随插件自动加载到 Agent 上下文，常驻 Token 开销为零。
+插件通过[全局规则](rules/AGENTS.md)和[编排技能](skills/agy-codex-workflow/SKILL.md)约定工作方式。`README.md` 仅供人阅读，不会随插件自动加载到 Agent 上下文，常驻 Token 开销为零。
 
 ## 谁负责什么
 
@@ -67,36 +67,36 @@ AGY 核对实际差异、运行验证、汇报结果与未验证项
 
 ### 克隆插件
 
-仓库名是 `agy-codex-workflow`，本地插件目录名为 `codex-workflow`。如果目标目录已有内容，请先检查本地改动，避免覆盖。
+如果目标目录已有内容，请先检查本地改动，避免覆盖。
 
-**macOS / Linux** 安装到 `~/.gemini/config/plugins/codex-workflow`。
+**macOS / Linux** 安装到 `~/.gemini/config/plugins/agy-codex-workflow`。
 
 ```bash
-git clone "https://github.com/MeLoDytonghua/agy-codex-workflow.git" "$HOME/.gemini/config/plugins/codex-workflow"
+git clone "https://github.com/MeLoDytonghua/agy-codex-workflow.git" "$HOME/.gemini/config/plugins/agy-codex-workflow"
 ```
 
-**Windows PowerShell** 安装到 `%USERPROFILE%\.gemini\config\plugins\codex-workflow`。
+**Windows PowerShell** 安装到 `%USERPROFILE%\.gemini\config\plugins\agy-codex-workflow`。
 
 ```powershell
-git clone "https://github.com/MeLoDytonghua/agy-codex-workflow.git" "$env:USERPROFILE\.gemini\config\plugins\codex-workflow"
+git clone "https://github.com/MeLoDytonghua/agy-codex-workflow.git" "$env:USERPROFILE\.gemini\config\plugins\agy-codex-workflow"
 ```
 
-重新打开 Antigravity，在插件列表中确认 **Codex Workflow** 已启用。在目标项目里新建对话，使用下方提示开始。若外部子智能体不可用，AGY 会停下并报告原因。
+重新打开 Antigravity，在插件列表中确认 **AGY Codex Workflow** 已启用。在目标项目里新建对话，使用下方提示开始。若外部子智能体不可用，AGY 会停下并报告原因。
 
 ## 使用示例
 
-- **L1** “用 codex-orchestrator 把设置页的‘提交’改为‘保存’，只改中文文案。”
-- **L2** “列表加载到空页后还在请求。先复现并给出方案，确认后派 Codex 修复，独立审查并跑回归测试。”
-- **L3** “把串行任务队列改为并发执行，保留取消语义。先让 Codex 查状态机和隐式调用方，把有争议的取舍列给我。”
+- **L1** “按 agy-codex-workflow 把设置页的‘提交’改为‘保存’，只改中文文案。”
+- **L2** “列表加载到空页后还在请求。按 agy-codex-workflow 先复现并给出方案，确认后派 Codex 修复，独立审查并跑回归测试。”
+- **L3** “按 agy-codex-workflow 把串行任务队列改为并发执行，保留取消语义。先让 Codex 查状态机和隐式调用方，把有争议的取舍列给我。”
 
 ## 插件目录
 
 ```text
-codex-workflow/
+agy-codex-workflow/
 ├── plugin.json                         插件清单与提示词
 ├── assets/logo.svg                     插件图标
 ├── rules/AGENTS.md                     全局工程规则
-├── skills/codex-orchestrator/SKILL.md  五阶段编排流程与派单模板
+├── skills/agy-codex-workflow/SKILL.md  五阶段编排流程与派单模板
 ├── README.md
 ├── LICENSE
 └── .gitignore
