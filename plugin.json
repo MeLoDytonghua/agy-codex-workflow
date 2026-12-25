@@ -1,7 +1,7 @@
 {
   "name": "agy-codex-workflow",
   "displayName": "AGY Codex Workflow",
-  "version": "1.3.1",
+  "version": "1.3.2",
   "author": {
     "name": "MeLoDytonghua",
     "url": "https://github.com/MeLoDytonghua"
@@ -13,6 +13,6 @@
   "suggestedPrompts": [
     "按 L1 修正设置页的提示文案，先确认文件和验证方式。",
     "按 L2 复现这个 Bug，确认方案后让 Codex 修复并独立审查。",
-    "按 L3 规划并发重构，先让 Codex 只读审查方案，再把取舍交给我。"
+    "按 L3 规划并发重构，先用大白话和我确认方向，点头后再让 Codex 查技术坑。"
   ]
 }
